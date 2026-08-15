@@ -1,0 +1,47 @@
+Job Title: Machine Learning Engineer
+
+About the Role:
+
+We are looking for a Machine Learning Engineer to design, develop,
+deploy, and maintain machine learning and NLP solutions.
+
+Required Skills:
+
+- Python
+- Machine Learning
+- Natural Language Processing (NLP)
+- SQL
+- Scikit-learn
+- PyTorch or TensorFlow
+
+Preferred Skills:
+
+- AWS
+- FastAPI
+- Docker
+- Kubernetes
+- Hugging Face Transformers
+- Generative AI
+
+Experience:
+
+- Minimum 3 years of relevant experience in machine learning,
+  data science, NLP, or AI engineering.
+- Experience building and deploying production machine learning
+  models.
+- Experience developing APIs for machine learning applications.
+
+Education:
+
+- Bachelor's or Master's degree in Computer Science,
+  Artificial Intelligence, Data Science, or a related field.
+
+Responsibilities:
+
+- Develop and evaluate machine learning models.
+- Build NLP and generative AI applications.
+- Process and analyze structured and unstructured data.
+- Deploy machine learning models using cloud or containerized
+  infrastructure.
+- Develop scalable APIs for model inference.
+- Collaborate with software engineers and data scientists.

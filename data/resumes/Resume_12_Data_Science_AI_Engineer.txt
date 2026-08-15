@@ -1,0 +1,21 @@
+MEERA IYER
+Data Science / AI Engineer
+Email: meera.iyer@example.com
+
+SUMMARY
+Data Science professional with 5 years of experience in machine learning,
+NLP and production analytics systems.
+
+SKILLS
+Python, Machine Learning, Natural Language Processing (NLP), SQL,
+Scikit-learn, TensorFlow, AWS, FastAPI, Docker, Generative AI, Pandas, NumPy
+
+EXPERIENCE
+Senior Data Scientist - Analytics Systems - Mar 2021 to Present
+- Developed supervised machine learning models and NLP pipelines.
+- Built REST APIs for model inference with FastAPI.
+- Deployed containerized services on AWS using Docker.
+
+EDUCATION
+Master of Science in Data Science
+Example University, 2020
